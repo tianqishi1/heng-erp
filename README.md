@@ -1,5 +1,11 @@
 # 衡 ERP（HengERP）— AI 原生开源 ERP · M1
 
+[![ci](https://github.com/tianqishi1/heng-erp/actions/workflows/ci.yml/badge.svg)](https://github.com/tianqishi1/heng-erp/actions/workflows/ci.yml)
+
+简体中文 | [English](README_EN.md)
+
+**亮点：44 项测试 + 17 黄金评测 CI 门禁 · LLM 永不直接写账 · 四眼收款 · 自进化零退化门禁**
+
 
 > **生态**：底座 [agent-base](https://github.com/tianqishi1/agent-base) · 评测 [eval-pipeline](https://github.com/tianqishi1/eval-pipeline) · 技能 [marketing-skills-cn](https://github.com/tianqishi1/marketing-skills-cn)
 
